@@ -39,7 +39,7 @@
 
     <application
         android:name=".VectrasApp"
-        android:allowBackup="true"
+        android:allowBackup="false"
         android:banner="@drawable/tv_banner"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
@@ -162,7 +162,7 @@
         <activity
             android:name=".CqcmActivity"
             android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
-            android:exported="true" />
+            android:exported="false" />
         <activity
             android:name=".creator.QemuParamsEditorActivity"
             android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
@@ -181,12 +181,12 @@
         <activity
             android:name=".AboutActivity"
             android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
-            android:exported="true"
+            android:exported="false"
             android:label="@string/about_app" />
         <activity
             android:name=".ImagePrvActivity"
             android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout"
-            android:exported="true" />
+            android:exported="false" />
         <activity
             android:name="com.vectras.qemu.MainVNCActivity"
             android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|screenLayout|fontScale|uiMode|orientation|screenSize|smallestScreenSize"
@@ -203,7 +203,7 @@
             android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout" />
         <activity
             android:name=".DataExplorerActivity"
-            android:exported="true"
+            android:exported="false"
             android:label="Data Explorer" />
         <activity
             android:name=".creator.SetArchActivity"
@@ -231,7 +231,7 @@
             android:exported="false" />
         <service
             android:name="com.termux.app.RunCommandService"
-            android:exported="true"
+            android:exported="false"
             android:stopWithTask="true" /> <!-- Termux-X11 -->
         <activity
             android:name=".x11.X11Activity"
